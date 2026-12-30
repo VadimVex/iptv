@@ -1,0 +1,867 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/epgm.xml,https://iptvx.one/EPG_LITE" x-tvg-url="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/epgm.xml"
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kazakhstan.png" tvg-id="kazakhstan" tvg-country="KZ" group-title="Казахстан", Qazaqstan
+https://ucdn.beetv.kz/bpk-tv/000004208/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1810" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/xabar.png" tvg-id="xabar" tvg-country="KZ" group-title="Казахстан", Хабар
+https://ucdn.beetv.kz/bpk-tv/000004211/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2518" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy-kanal-eurasia-kz.png" tvg-id="pervy-kanal-eurasia-kz" tvg-country="KZ" group-title="Казахстан", Первый канал Евразия
+https://ucdn.beetv.kz/bpk-tv/000000669/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1135" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ktk-kz.png" tvg-id="ktk-kz" tvg-country="KZ" group-title="Казахстан", КТК
+https://ucdn.beetv.kz/bpk-tv/000000672/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ktk-kz.png" tvg-id="ktk-kz" tvg-country="KZ" group-title="Казахстан", КТК
+http://89.218.30.37/ktklive/live.hq/playlist.m3u8
+#EXTINF:0 type="stream" channelId="394" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntk-kz.png" tvg-id="ntk-kz" tvg-country="KZ" group-title="Казахстан", НТК
+https://ucdn.beetv.kz/bpk-tv/000000673/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="394" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntk-kz.png" tvg-id="ntk-kz" tvg-country="KZ" group-title="Казахстан", НТК
+https://ucdn.beetv.kz/bpk-tv/000008733/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000663/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/31.png" tvg-id="31-kanal-kz" tvg-country="KZ" group-title="Казахстан", 31 канал
+https://ucdn.beetv.kz/bpk-tv/000000663/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000659/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/7kanal-kz.png" tvg-id="7kanal-kz" tvg-country="KZ" group-title="Казахстан", Седьмой канал
+https://ucdn.beetv.kz/bpk-tv/000000659/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000666/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/astana.png" tvg-id="astana" tvg-country="KZ" group-title="Казахстан", Astana tv
+https://ucdn.beetv.kz/bpk-tv/000000666/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2791" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almaty.png" tvg-id="almaty" tvg-country="KZ" group-title="Казахстан", Almaty tv
+https://ucdn.beetv.kz/bpk-tv/000000667/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2525" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/xabar24.png" tvg-id="xabar24" tvg-country="KZ" group-title="Казахстан", 24 KZ
+https://ucdn.beetv.kz/bpk-tv/000005177/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kazakh-tv.png" tvg-id="kazakh-tv" tvg-country="KZ" group-title="Казахстан", Jibek Joly
+https://ucdn.beetv.kz/bpk-tv/000000941/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2524" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kazsport.png" tvg-id="kazsport" tvg-country="KZ" group-title="Казахстан", Qazsport
+https://ucdn.beetv.kz/bpk-tv/000003038/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/balapan.png" tvg-id="balapan" tvg-country="KZ" group-title="Казахстан", Balapan
+https://ucdn.beetv.kz/bpk-tv/000005178/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000006116/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/abaitv.png" tvg-id="abaitv" tvg-country="KZ" group-title="Казахстан", ABAI TV
+https://ucdn.beetv.kz/bpk-tv/000006116/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/info-kanal.png" tvg-country="KZ" group-title="Казахстан", Инфоканал
+https://ucdn.beetv.kz/bpk-tv/100006592/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1945" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/muzzone.png" tvg-id="muzzone" group-title="Казахстан", Muzzone
+https://ucdn.beetv.kz/bpk-tv/000000783/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/5kanal-karaganda.png" tvg-id="5kanal-karaganda" tvg-country="KZ" group-title="Казахстан", 5 канал (региональный)
+https://ucdn.beetv.kz/bpk-tv/000000950/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/otyrar-tv.png" tvg-id="otyrar-tv" tvg-country="KZ" group-title="Казахстан", Отырар-TV
+https://ucdn.beetv.kz/bpk-tv/000001052/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2526" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/hit-tv.png" tvg-id="hit-tv" group-title="Казахстан", Hit TV
+https://ucdn.beetv.kz/bpk-tv/000001213/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2521" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/novoe-televidenie.png" tvg-id="novoe-televidenie" tvg-country="KZ" group-title="Казахстан", Новое Телевидение
+https://ucdn.beetv.kz/bpk-tv/000001380/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/turan-tv.png" tvg-id="turan-tv" tvg-country="KZ" group-title="Казахстан", Turan TV
+https://ucdn.beetv.kz/bpk-tv/000001404/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zhetysu.png" tvg-id="zhetysu" tvg-country="KZ" group-title="Казахстан", Жетiсу
+https://ucdn.beetv.kz/bpk-tv/000001458/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tdk-42.png" group-title="Казахстан", TDK 42
+https://ucdn.beetv.kz/bpk-tv/000001507/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/aifak-kz.png" tvg-id="aifak-kz" tvg-country="KZ" group-title="Казахстан", Айғақ
+https://ucdn.beetv.kz/bpk-tv/000001510/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/alautv.png" tvg-id="alautv" tvg-country="KZ" group-title="Казахстан", Алау ТВ
+https://ucdn.beetv.kz/bpk-tv/000001511/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/irbis.png" tvg-id="irbis" tvg-country="KZ" group-title="Казахстан", Ирбис TV
+https://ucdn.beetv.kz/bpk-tv/000001513/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rika.png" tvg-id="rika" group-title="Казахстан", РИКА-ТВ
+https://ucdn.beetv.kz/bpk-tv/000001514/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tvk-6.png" group-title="Казахстан", ТВК 6
+https://ucdn.beetv.kz/bpk-tv/000001516/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/qostanai-kz.png" tvg-id="qostanai-kz" tvg-country="KZ" group-title="Казахстан", Qostanai
+https://ucdn.beetv.kz/bpk-tv/000001521/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/atyray.png" tvg-id="atyray" tvg-country="KZ" group-title="Казахстан", Atyraý
+https://ucdn.beetv.kz/bpk-tv/000001570/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/aqtobe.png" tvg-id="aqtobe" tvg-country="KZ" group-title="Казахстан", Aqtobe
+https://ucdn.beetv.kz/bpk-tv/000001571/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/altai-kz.png" tvg-id="altai-kz" tvg-country="KZ" group-title="Казахстан", Altai
+https://ucdn.beetv.kz/bpk-tv/000001572/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/aqjaiyq.png" tvg-id="aqjaiyq" tvg-country="KZ" group-title="Казахстан", Aqjaiyq
+https://ucdn.beetv.kz/bpk-tv/000001689/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4847" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tvoyo-tv-kz.png" tvg-id="tvoyo-tv-kz" tvg-country="KZ" group-title="Казахстан", Твоё Телевидение
+https://ucdn.beetv.kz/bpk-tv/000002721/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1569" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/77tv-kz.png" group-title="Казахстан", 77 TV
+https://ucdn.beetv.kz/bpk-tv/000002851/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4846" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/toy-duman.png" tvg-id="toy-duman" tvg-country="KZ" group-title="Казахстан", Той Думан
+https://ucdn.beetv.kz/bpk-tv/000002936/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/koshe.png" tvg-id="kokshe" tvg-country="KZ" group-title="Казахстан", Kókshe
+https://ucdn.beetv.kz/bpk-tv/000003021/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2517" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/saryarqa.png" tvg-id="saryarqa" tvg-country="KZ" group-title="Казахстан", Saryarqa
+https://ucdn.beetv.kz/bpk-tv/000003146/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/jambyl-kz.png" tvg-id="jambyl-kz" tvg-country="KZ" group-title="Казахстан", Jambyl
+https://ucdn.beetv.kz/bpk-tv/000003244/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/qyzylorda-kz.png" tvg-id="qyzylorda-kz" tvg-country="KZ" group-title="Казахстан", Qyzylorda
+https://ucdn.beetv.kz/bpk-tv/000003246/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mangystay.png" tvg-id="mangystay" tvg-country="KZ" group-title="Казахстан", Mańǵystaý
+https://ucdn.beetv.kz/bpk-tv/000003247/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ertis.png" tvg-id="ertis" tvg-country="KZ" group-title="Казахстан", Ertis
+https://ucdn.beetv.kz/bpk-tv/000003248/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/qyzyljar.png" tvg-id="qyzyljar" tvg-country="KZ" group-title="Казахстан", Qyzyljar
+https://ucdn.beetv.kz/bpk-tv/000003249/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/semei.png" tvg-id="semei" tvg-country="KZ" group-title="Казахстан", Semei
+https://ucdn.beetv.kz/bpk-tv/000003250/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ontustik.png" tvg-id="ontustik" tvg-country="KZ" group-title="Казахстан", Ońtústik
+https://ucdn.beetv.kz/bpk-tv/000003251/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ulytau-kz.png" tvg-id="ulytau-kz" tvg-country="KZ" group-title="Казахстан", Ulytau
+https://ucdn.beetv.kz/bpk-tv/000003604/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/atameken-business.png" tvg-id="atameken-business" tvg-country="KZ" group-title="Казахстан", Atameken bussiness channel
+https://ucdn.beetv.kz/bpk-tv/000005322/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-sport-ext.png" tvg-id="q-sport-ext" tvg-country="KZ" group-title="Казахстан", Q league
+https://ucdn.beetv.kz/bpk-tv/000006969/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/turkistan.png" tvg-id="turkistan" tvg-country="KZ" group-title="Казахстан", Туркестан
+https://ucdn.beetv.kz/bpk-tv/000007248/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/qadam.png" tvg-id="qadam" group-title="Казахстан", Qadam
+https://ucdn.beetv.kz/bpk-tv/000007309/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000007615/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/qsport-kz.png" tvg-id="qsport-kz" group-title="Казахстан", Q Arena sport
+https://ucdn.beetv.kz/bpk-tv/000007615/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-live.png" tvg-id="q-live3-kz" group-title="Казахстан", Q Live 3
+https://ucdn.beetv.kz/bpk-tv/000008445/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008488/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mirovoe-kino-kz.png" tvg-id="mirovoe-kino-kz" tvg-country="KZ" group-title="Казахстан", Мировое кино
+https://ucdn.beetv.kz/bpk-tv/000008488/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008489/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/semejnoe-kino-kz.png" tvg-id="semejnoe-kino-kz" tvg-country="KZ" group-title="Казахстан", Семейное кино
+https://ucdn.beetv.kz/bpk-tv/000008489/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008490/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kinoboevik-kz.png" tvg-id="kinoboevik-kz" tvg-country="KZ" group-title="Казахстан", Кинобоевик
+https://ucdn.beetv.kz/bpk-tv/000008490/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008491/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/premium-kino-kz.png" tvg-id="premium-kino-kz" tvg-country="KZ" group-title="Казахстан", Премиум кино
+https://ucdn.beetv.kz/bpk-tv/000008491/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-live-1.png" tvg-id="q-live1-kz" group-title="Казахстан", Q Live 1
+https://ucdn.beetv.kz/bpk-tv/000008725/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-live-2.png" tvg-id="q-live2-kz" group-title="Казахстан", Q Live 2
+https://ucdn.beetv.kz/bpk-tv/000008726/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-live-4.png" tvg-id="q-live4-kz" group-title="Казахстан", Q Live 4
+https://ucdn.beetv.kz/bpk-tv/000008727/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/live-5.png" group-title="Казахстан", Live 5
+https://ucdn.beetv.kz/bpk-tv/000008728/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/live-6.png" group-title="Казахстан", Live 6
+https://ucdn.beetv.kz/bpk-tv/000008729/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sport-plus-kz.png" tvg-id="sport-plus-kz" tvg-country="KZ" group-title="Казахстан", Sport+
+https://ucdn.beetv.kz/bpk-tv/000008731/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008848/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-football-kz.png" tvg-id="q-football-kz" tvg-country="KZ" group-title="Казахстан", Q Football
+https://ucdn.beetv.kz/bpk-tv/000008848/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/salemalem-kz.png" tvg-id="salemalem-kz" tvg-country="KZ" group-title="Казахстан", Sälem, älem!
+https://ucdn.beetv.kz/bpk-tv/000008864/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/koktem-kz.png" tvg-id="koktem-kz" tvg-country="KZ" group-title="Казахстан", Köktem
+https://ucdn.beetv.kz/bpk-tv/000008934/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/show-kz.png" tvg-id="show-kz" tvg-country="KZ" group-title="Казахстан", Show kz
+https://ucdn.beetv.kz/bpk-tv/000008944/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5218" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/dostyk-kz.png" group-title="Казахстан", Достық
+https://ucdn.beetv.kz/bpk-tv/000009344/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-movies.png" tvg-id="beetv-movies" tvg-country="KZ" group-title="Казахстан", BeeTV Movies
+https://ucdn.beetv.kz/bpk-tv/000009430/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-sport-kz.png" tvg-id="beetv-sport-kz" group-title="Казахстан", BeeTV Sport
+https://ucdn.beetv.kz/bpk-tv/000009431/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-series.png" tvg-id="beetv-series" tvg-country="KZ" group-title="Казахстан", BeeTV Series
+https://ucdn.beetv.kz/bpk-tv/000009432/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kultura.png" tvg-id="kultura" tvg-country="RU" group-title="Федеральные", Россия К
+https://ucdn.beetv.kz/bpk-tv/000000066/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000079/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-mir.png" tvg-id="ntv-mir" group-title="Федеральные", НТВ Мир
+https://ucdn.beetv.kz/bpk-tv/000000079/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tvcentr.png" tvg-id="tvci" group-title="Федеральные", ТВ Центр
+https://ucdn.beetv.kz/bpk-tv/000000112/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="244" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/spas.png" tvg-id="spas" tvg-country="RU" group-title="Федеральные", Спас
+https://ucdn.beetv.kz/bpk-tv/000000247/tve/index.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="sts" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png", СТС
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000812/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rtr-planeta-azia.png" tvg-id="rtr-planeta-azia" tvg-shift="2" group-title="Федеральные", РТР-Планета
+https://ucdn.beetv.kz/bpk-tv/000000812/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000001227/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy.png" tvg-id="pervy" tvg-country="RU" group-title="Федеральные", Первый канал
+https://ucdn.beetv.kz/bpk-tv/000001227/tve/index.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="domashny" tvg-logo="https://ngrch.github.io/iptv/logos/domashniy.png", Домашний
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="rentv" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png", РЕН ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:0 type="stream" channelId="138" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir.png" tvg-id="mir" tvg-country="RU" group-title="Федеральные", Мир
+https://ucdn.beetv.kz/bpk-tv/000002555/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="7" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/piaty-int.png" tvg-id="piaty-int" group-title="Федеральные", Пятый канал
+https://ucdn.beetv.kz/bpk-tv/000003718/tve/index.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="tv3-ru" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png", ТВ3 HD
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=bPnzJEabhdmbVSSFAqTxtQ&e=2097153903
+#EXTINF:-1 group-title="Федеральные" tvg-id="tv3-ru" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png", ТВ3 (резерв)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="tv3-ru-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png", ТВ3 +4 (резерв)
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="piatnica" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png", Пятница!
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tnt-kz.png" group-title="Федеральные", ТНТ
+https://ucdn.beetv.kz/bpk-tv/000007833/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir-pl4.png" tvg-id="mir-pl4" tvg-country="RU" shift="4" group-title="Федеральные", Мир +4
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zvezda.png" tvg-id="zvezda" tvg-country="RU" group-title="Федеральные", Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/prnk-tv.png" tvg-id="prnk-tv" tvg-country="RU" group-title="Федеральные", Первый Российский Национальный канал
+https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-id="ntv" tvg-name="НТВ HD" group-title="Федеральные", НТВ HD
+https://cdn.ntv.ru/ntv0/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-id="rossia1" tvg-name="Россия 1 HD" group-title="Федеральные", Россия 1 HD
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-id="rossia1" tvg-name="Россия 1 +2 HD" group-title="Федеральные", Россия 1 +2 HD
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kultura.png" tvg-id="kultura" tvg-name="Россия К HD (резерв Смотрим)" group-title="Федеральные", Россия К HD (резерв Смотрим)
+https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir.png" tvg-id="mir" tvg-name="Мир HD (резерв)" group-title="Федеральные", Мир HD (резерв)
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-id="ntv" tvg-name="НТВ Санкт-Петербург" group-title="Федеральные", НТВ Санкт-Петербург [РЕЗЕРВ]
+https://cdn.ntv.ru/ntv-spb/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +1 HD" group-title="Федеральные", Россия 1 +1 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +3 HD" group-title="Федеральные", Россия 1 +3 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus3/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +4 HD" group-title="Федеральные", Россия 1 +4 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus4/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +5 HD" group-title="Федеральные", Россия 1 +5 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus5/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +6 HD" group-title="Федеральные", Россия 1 +6 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus6/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +7 HD" group-title="Федеральные", Россия 1 +7 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus7/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +8 HD" group-title="Федеральные", Россия 1 +8 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus8/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/960px-Russia-1.svg.png" tvg-name="Россия 1 +9 HD" group-title="Федеральные", Россия 1 +9 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia1_plus9/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kultura.png" tvg-name="Россия К +2 HD" group-title="Федеральные", Россия К +2 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia_k_dubl1/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kultura.png" tvg-name="Россия К +4 HD" group-title="Федеральные", Россия К +4 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia_k_dubl2/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kultura.png" tvg-name="Россия К +7 HD" group-title="Федеральные", Россия К +7 HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls2/russia_k_dubl3/playlist_5.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl1" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png", НТВ +1
+https://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_SARATOV_NTV/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png", НТВ +2
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_2/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl4" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png", НТВ +4
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_4/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl7" tvg-logo="https://ngrch.github.io/iptv/logos/ntv.png", НТВ +7
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV_7/variant.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/arxyz24.png" tvg-id="arxyz24" tvg-country="RU" group-title="Региональные", Архыз 24
+https://arhiz24.mediacdn.ru/sr1/arhis24/playlist_sdlow.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/volga-24.png" tvg-id="vremia-n" group-title="Региональные", Волга 24
+https://live-nntv2.cdnvideo.ru/nntv2/vremyan/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mordovia-24.png" tvg-id="mordovia-24" tvg-country="RU" group-title="Региональные", Мордовия 24
+https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nn-24.png" tvg-id="nn-24" tvg-country="RU" group-title="Региональные", Нижний Новгород 24
+https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sochi24.png" tvg-id="sochi24" tvg-country="RU" group-title="Региональные", Сочи 24
+https://serv30.vintera.tv/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tolyatti24.png" tvg-id="tolyatti24" tvg-country="RU" group-title="Региональные", Тольятти 24
+https://tvtogliatti24.ru/hls/live1080/index.m3u8
+#EXTINF:0 type="stream" channelId="1485" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tnv-planeta.png" tvg-id="tnv-planeta" tvg-country="RU" group-title="Региональные", ТНВ планета
+https://ucdn.beetv.kz/bpk-tv/000000418/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/gubernia-samara.png" tvg-id="gubernia-samara" tvg-country="RU" group-title="Региональные", Самара 450
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nika-tv.png" tvg-id="nika-tv" group-title="Региональные", Ника ТВ
+http://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntm.png" tvg-id="ntm" tvg-country="RU" group-title="Региональные", НТМ
+http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/salam.png" tvg-id="salam" tvg-country="RU" group-title="Региональные", Салям
+http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s1-surgut.png" tvg-id="s1-surgut" tvg-country="RU" group-title="Региональные", С1
+https://sitv.ru/hls/stv.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s1-surgut.png" tvg-id="s1-surgut" tvg-country="RU" group-title="Региональные", С1
+https://sitv.ru/hls/stv1024.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s1-surgut.png" tvg-id="s1-surgut" tvg-country="RU" group-title="Региональные", С1
+https://sitv.ru/hls/stv512.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s86-surgut.png" tvg-country="RU" group-title="Региональные", С86
+https://sitv.ru/hls/s86.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s86-surgut.png" tvg-country="RU" group-title="Региональные", С86
+https://sitv.ru/hls/s861024.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/s86-surgut.png" tvg-country="RU" group-title="Региональные", С86
+https://sitv.ru/hls/s86512.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/echotv.png" group-title="Региональные", Эхо ТВ
+http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/12-omsk.png" tvg-id="12-omsk" tvg-country="RU" group-title="Региональные", 12 канал Омск
+https://gtrkomsk-live.cdnvideo.ru/gtrkomsk/gtrkomsk.smil/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/aist.png" tvg-id="aist" tvg-country="RU" group-title="Региональные", Аист
+https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/720.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/576.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/360.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/240.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/almazny-kray.png" tvg-id="almazny-kray" tvg-country="RU" group-title="Региональные", Алмазный край
+https://stream.almaz-media.tv/hls/144.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv-guberniya.png" tvg-id="tv-guberniya" group-title="Региональные", TV Губерния
+https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/volga.png" tvg-id="volga" group-title="Региональные", Волга
+https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rgvk-dagestan.png" tvg-id="rgvk-dagestan" group-title="Региональные", РГВК Дагестан
+https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/krasnodar.png" tvg-id="krasnodar" tvg-country="RU" group-title="Региональные", Краснодар
+https://live-tvkrasnodar-soc.cdnvideo.ru/tvkrasnodar-soc/social/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy-krymsky.png" tvg-id="pervy-krymsky" group-title="Региональные", Первый крымский
+https://cdn.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mtv-volgograd.png" tvg-id="mtv-volgograd" tvg-country="RU" group-title="Региональные", МТВ Волгоград
+https://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ramenskoe-tv.png" tvg-id="ramenskoe-tv" group-title="Региональные", Раменское ТВ
+https://e10-ll.facecast.net/rtv/0.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/trk-ryazan.png" tvg-id="trk-ryazan" tvg-country="RU" group-title="Региональные", ТКР Рязань
+https://live-tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/yugra.png" tvg-id="yugra" tvg-country="RU" group-title="Региональные", Югра
+https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntrk-ingushetia.png" tvg-id="ntrk-ingushetia" tvg-country="RU" group-title="Региональные", Магас
+https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy-rostovsky.png" tvg-id="pervy-rostovsky" tvg-country="RU" group-title="Региональные", Первый Ростовский
+https://rost.mediacdn.ru/cdn/rostov1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pervy-yaroslavsky.png" tvg-id="pervy-yaroslavsky" tvg-country="RU" group-title="Региональные", ЯПервый
+https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ck1-ua.png" group-title="Региональные", СК1
+https://cdn10.live-tv.cloud/sk1zt/sk1zt-abr-lq/playlist.m3u8
+#EXTINF:-1 group-title="Региональные" tvg-id="doverie" tvg-logo="https://ngrch.github.io/iptv/logos/moskva-doverie.png", Москва Доверие
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tvxxi.png" tvg-id="tvxxi" group-title="Кино", ТВ21
+https://ucdn.beetv.kz/bpk-tv/000000006/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/hollywood.png" tvg-id="hollywood" group-title="Кино", Hollywood
+https://ucdn.beetv.kz/bpk-tv/000000031/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000050/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/domkino.png" tvg-id="domkino" group-title="Кино", Дом кино
+https://ucdn.beetv.kz/bpk-tv/000000050/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000078/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nst.png" tvg-id="nst" group-title="Кино", НСТ
+https://ucdn.beetv.kz/bpk-tv/000000078/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/feniks-plus-kino.png" tvg-id="feniks-plus-kino" group-title="Кино", Феникс+ Кино
+https://ucdn.beetv.kz/bpk-tv/000000125/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000152/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/evrokino.png" tvg-id="evrokino" group-title="Кино", Еврокино
+https://ucdn.beetv.kz/bpk-tv/000000152/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000239/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/cinema-ru.png" tvg-id="cinema-ru" group-title="Кино", Cinema
+https://ucdn.beetv.kz/bpk-tv/000000239/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/lubimoe-kino.png" tvg-id="lubimoe-kino" group-title="Кино", Любимое кино
+https://ucdn.beetv.kz/bpk-tv/000000283/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000868/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/vip-premiere.png" tvg-id="vip-premiere" group-title="Кино", Viju+ Premiere
+https://ucdn.beetv.kz/bpk-tv/000000868/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000869/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/vip-megahit.png" tvg-id="vip-megahit" group-title="Кино", Viju+ Megahit
+https://ucdn.beetv.kz/bpk-tv/000000869/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000870/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/vip-comedy.png" tvg-id="vip-comedy" group-title="Кино", Viju+ Comedy
+https://ucdn.beetv.kz/bpk-tv/000000870/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2802" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/bollywood-hd.png" tvg-id="bollywood-hd" group-title="Кино", Bollywood
+https://ucdn.beetv.kz/bpk-tv/000001419/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8?begin=${start}&end=${timestamp}" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/domkino-premium.png" tvg-id="domkino-premium" tvg-country="RU" group-title="Кино", Дом кино Premium
+https://ucdn.beetv.kz/bpk-tv/000002943/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000003747/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv1000.png" tvg-id="tv1000" group-title="Кино", Viju TV1000
+https://ucdn.beetv.kz/bpk-tv/000003747/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv1000-russkoe-kino.png" tvg-id="tv1000-russkoe-kino" group-title="Кино", Viju TV1000 русское
+https://ucdn.beetv.kz/bpk-tv/000003748/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kinosat.png" tvg-id="kinosat" group-title="Кино", Киноман
+https://ucdn.beetv.kz/bpk-tv/000003871/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv1000-action.png" tvg-id="tv1000-action" group-title="Кино", Viju TV1000 action
+https://ucdn.beetv.kz/bpk-tv/000003910/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004207/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/russky-illuzion.png" tvg-id="russky-illuzion" group-title="Кино", Русский иллюзион
+https://ucdn.beetv.kz/bpk-tv/000004207/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4517" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/flixsnip.png" tvg-id="flixsnip" group-title="Кино", FlixSnip
+https://ucdn.beetv.kz/bpk-tv/000004466/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004534/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/pobeda.png" tvg-id="pobeda" group-title="Кино", Победа
+https://ucdn.beetv.kz/bpk-tv/000004534/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004582/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/illuzion-plus.png" tvg-id="illuzion-plus" group-title="Кино", Иллюзион+
+https://ucdn.beetv.kz/bpk-tv/000004582/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-kino-hit.png" tvg-id="q-kino-hit" group-title="Кино", Кинодрама
+https://ucdn.beetv.kz/bpk-tv/000005449/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mosfilm.png" tvg-id="mosfilm" tvg-country="RU" group-title="Кино", Мосфильм. Золотая коллекция
+https://ucdn.beetv.kz/bpk-tv/000006365/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kineko.png" tvg-id="kineko" group-title="Кино", Кинеко
+https://ucdn.beetv.kz/bpk-tv/000008136/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/suspense.png" tvg-id="suspense" group-title="Кино", Suspense
+https://ucdn.beetv.kz/bpk-tv/000008739/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/romance.png" tvg-id="romance" group-title="Кино", Romance
+https://ucdn.beetv.kz/bpk-tv/000008780/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Любовь HD" group-title="Кино", Смотрим 100% Любовь HD
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Мужское HD" group-title="Кино", Смотрим 100% Мужское HD
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Классика HD" group-title="Кино", Смотрим 100% Классика HD
+https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Горького HD" group-title="Кино", Смотрим 100% Горького HD
+https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Кинопремьера HD" group-title="Кино", Кинопремьера HD [РЕЗЕРВ]
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
+#EXTINF:-1 group-title="Кино", Кинохит
+http://185.121.1.163:8083/Kinohit/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Мужское кино" group-title="Кино", Мужское кино [РЕЗЕРВ]
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Наше новое кино" group-title="Кино", Наше новое кино [РЕЗЕРВ]
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+#EXTINF:-1 group-title="Кино", OVAA
+http://tv.tuva.ru/ovaa/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/kinomenyu.png", КиноМеню
+https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/kinosezon.png", Киносезон
+https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 group-title="Кино", Киноужас
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
+#EXTINF:-1 group-title="Кино", Киномикс
+http://185.121.1.163:8083/Kinomiks/index.m3u8
+#EXTINF:-1 group-title="Кино", Kinoteatr
+http://185.121.1.163:8083/Kinoteatr/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/sovetskoe-kino.png", Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/art.png", Арт
+http://185.23.80.23:8080/ART/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/klassika-kino.png", Классика Кино
+https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8
+#EXTINF:-1 group-title="Кино" tvg-logo="https://ngrch.github.io/iptv/logos/star-cinema.png", Star Cinema
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=4158
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000134/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sony-scifi.png" tvg-id="sony-scifi" group-title="Сериалы", .sci-fi
+https://ucdn.beetv.kz/bpk-tv/000000134/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000213/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sony-tv.png" tvg-id="sony-tv" group-title="Сериалы", .red
+https://ucdn.beetv.kz/bpk-tv/000000213/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir-seriala.png" tvg-id="mir-seriala" group-title="Сериалы", Мир сериала
+https://ucdn.beetv.kz/bpk-tv/000000319/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000351/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/amedia2.png" tvg-id="amedia2" group-title="Сериалы", A2
+https://ucdn.beetv.kz/bpk-tv/000000351/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000520/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sony-turbo.png" tvg-id="sony-turbo" group-title="Сериалы", .black
+https://ucdn.beetv.kz/bpk-tv/000000520/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000709/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/amedia-premium.png" tvg-id="amedia-premium" group-title="Сериалы", Amedia Premium
+https://ucdn.beetv.kz/bpk-tv/000000709/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000710/tve/index.m3u8?begin=${start}&end=${timestamp}" channelId="913" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/amedia1.png" tvg-id="amedia1" group-title="Сериалы", A1
+https://ucdn.beetv.kz/bpk-tv/000000710/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000001662/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/amedia-hit.png" tvg-id="amedia-hit" group-title="Сериалы", Amedia Hit
+https://ucdn.beetv.kz/bpk-tv/000001662/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002760/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-serial.png" tvg-id="ntv-serial" tvg-country="RU" group-title="Сериалы", НТВ сериал
+https://ucdn.beetv.kz/bpk-tv/000002760/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000003028/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/filmuadrama.png" tvg-id="filmua-drama" tvg-country="UA" group-title="Сериалы", FilmUADrama
+https://ucdn.beetv.kz/bpk-tv/000003028/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000003392/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/dorama.png" tvg-id="dorama" group-title="Сериалы", Дорама
+https://ucdn.beetv.kz/bpk-tv/000003392/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004375/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/vip-serial.png" tvg-id="vip-serial" group-title="Сериалы", Viju+serial
+https://ucdn.beetv.kz/bpk-tv/000004375/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004471/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/foxlife.png" tvg-id="foxlife" group-title="Сериалы", Fx Life
+https://ucdn.beetv.kz/bpk-tv/000004471/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000004472/tve/index.m3u8?begin=${start}&end=${timestamp}" channelId="177" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/fox.png" tvg-id="fox" group-title="Сериалы", FX
+https://ucdn.beetv.kz/bpk-tv/000004472/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/q-kino-alem.png" tvg-id="q-kino-alem" group-title="Сериалы", Киносериал
+https://ucdn.beetv.kz/bpk-tv/000005450/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5185" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/start-air.png" tvg-id="start-air" tvg-country="RU" group-title="Сериалы", Start.Air
+https://ucdn.beetv.kz/bpk-tv/000007815/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5186" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/start-world.png" tvg-id="start-world" tvg-country="RU" group-title="Сериалы", Start.World
+https://ucdn.beetv.kz/bpk-tv/000007818/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sreda.png" tvg-id="sreda" group-title="Сериалы", Среда
+https://ucdn.beetv.kz/bpk-tv/000008039/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5193" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sapfir.png" tvg-id="sapfir" group-title="Сериалы", Сапфир
+https://ucdn.beetv.kz/bpk-tv/000008135/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-sm.png" tvg-id="beetv-sm" group-title="Сериалы", BeeTV Семейные мелодрамы
+https://ucdn.beetv.kz/bpk-tv/000009429/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-id="ntv-hit" tvg-name="НТВ Хит" group-title="Сериалы", НТВ Хит
+https://cdn.ntv.ru/th_hit/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-serial.png" tvg-id="ntv-serial" tvg-name="НТВ Сериал (резерв НТВ)" group-title="Сериалы", НТВ Сериал (резерв НТВ)
+https://cdn.ntv.ru/th_serial/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Шеф HD" group-title="Сериалы", НТВ — Шеф HD
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Невский HD" group-title="Сериалы", НТВ — Невский HD
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Пёс HD" group-title="Сериалы", НТВ — Пёс HD
+https://cdn-dvr.ntv.ru/Pes/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Первый отдел HD" group-title="Сериалы", НТВ — Первый отдел HD
+https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Скорая помощь HD" group-title="Сериалы", НТВ — Скорая помощь HD
+https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Балабол HD" group-title="Сериалы", НТВ — Балабол HD
+https://cdn-dvr.ntv.ru/Balabol/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ — Пять минут тишины HD" group-title="Сериалы", НТВ — Пять минут тишины HD
+https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Сериал HD" group-title="Сериалы", Смотрим 100% Сериал HD [РЕЗЕРВ]
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000048/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/detsky.png" tvg-id="detsky" group-title="Детские", Уникум
+https://ucdn.beetv.kz/bpk-tv/000000048/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000049/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/detskiy-mir.png" tvg-id="detsky-mir" group-title="Детские", Детский мир
+https://ucdn.beetv.kz/bpk-tv/000000049/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000174/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tiji.png" tvg-id="tiji" group-title="Детские", Tiji
+https://ucdn.beetv.kz/bpk-tv/000000174/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/multimania.png" tvg-id="multimania" group-title="Детские", Мультиландия
+https://ucdn.beetv.kz/bpk-tv/000000203/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="183" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/gulli-girl.png" tvg-id="gulli-girl" group-title="Детские", Gulli girl
+https://ucdn.beetv.kz/bpk-tv/000000284/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/da-vinci.png" tvg-id="da-vinci" group-title="Детские", Da Vinci
+https://ucdn.beetv.kz/bpk-tv/000000333/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="322" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nick-jr.png" tvg-id="nick-jr" group-title="Детские", Nick Jr.
+https://ucdn.beetv.kz/bpk-tv/000000449/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="41" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nickelodeon-ru.png" tvg-id="nickelodeon-ru" group-title="Детские", Nickelodeon
+https://ucdn.beetv.kz/bpk-tv/000000499/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1503" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/karusel-int.png" tvg-id="karusel-int" group-title="Детские", Карусель international
+https://ucdn.beetv.kz/bpk-tv/000000781/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000001207/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mult.png" tvg-id="mult" group-title="Детские", Мульт
+https://ucdn.beetv.kz/bpk-tv/000001207/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002762/tve/index.m3u8?begin=${start}&end=${timestamp}" channelId="3556" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/v-gostiax-u-skazki.png" tvg-id="v-gostiax-u-skazki" tvg-country="RU" group-title="Детские", В гостях у сказки
+https://ucdn.beetv.kz/bpk-tv/000002762/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002928/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/o_.png" tvg-id="o_" tvg-country="RU" group-title="Детские", O!
+https://ucdn.beetv.kz/bpk-tv/000002928/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000003892/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sts-kids-hd.png" tvg-id="sts-kids-hd" group-title="Детские", СТС Kids
+https://ucdn.beetv.kz/bpk-tv/000003892/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="2711" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nicktoons.png" tvg-id="nicktoons" group-title="Детские", Nicktoons
+https://ucdn.beetv.kz/bpk-tv/000004365/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/liova.png" tvg-id="liova" tvg-country="RU" group-title="Детские", Лёва
+https://ucdn.beetv.kz/bpk-tv/000008003/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/sumiko.png" tvg-id="sumiko" tvg-country="RU" group-title="Детские", Sumiko
+https://ucdn.beetv.kz/bpk-tv/000008667/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/cartoon-classics.png" tvg-id="cartoon-classics" group-title="Детские", Cartoon Classics
+https://ucdn.beetv.kz/bpk-tv/000008795/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kinomult.png" tvg-id="kinomult" group-title="Детские", Киномульт
+https://ucdn.beetv.kz/bpk-tv/000008813/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kidstv.png" tvg-id="kidstv" group-title="Детские", Kids TV
+https://ucdn.beetv.kz/bpk-tv/000009373/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/umka.png" tvg-id="umka" group-title="Детские", Umka
+https://ucdn.beetv.kz/bpk-tv/000009436/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Детское HD" group-title="Детские", Смотрим 100% Детское HD
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="solnce" tvg-logo="https://ngrch.github.io/iptv/logos/solnce.png", Солнце
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
+#EXTINF:-1 group-title="Детские", Маша и Медведь
+https://rpn3.bozztv.com/dvrfl07/ushba79/index.m3u8
+#EXTINF:-1 group-title="Детские", Мультфильмы
+https://rpn3.bozztv.com/dvrfl07/ushba80/index.m3u8
+#EXTINF:-1 group-title="Детские" tvg-logo="https://ngrch.github.io/iptv/logos/ducktv.png", Ducktv
+https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-logo="https://ngrch.github.io/iptv/logos/smayl.png", Смайл
+https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-logo="https://ngrch.github.io/iptv/logos/shayan.png", Шаян
+http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
+#EXTINF:-1 group-title="Детские", Чип и Дейл
+http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
+#EXTINF:-1 group-title="Детские", NikNik
+https://hostrec.ru/live/wic2AtEFCLwsZcUkAgtZcjlYgjc.m3u8
+#EXTINF:-1 group-title="Детские", Союзмультфильмы
+http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:-1 group-title="Детские" tvg-logo="https://ngrch.github.io/iptv/logos/tooku.png", Тооку
+http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
+#EXTINF:-1 group-title="Детские" tvg-id="karusel-pl2" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png", Карусель +2
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_2/variant.m3u8
+#EXTINF:0 type="stream" catchup="shift" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/extreme.png" tvg-id="extreme-sports-ru" group-title="Спорт", Extreme Sports
+https://ucdn.beetv.kz/bpk-tv/000000026/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000135/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/viasat-sport.png" tvg-id="viasat-sport" group-title="Спорт", Viju+ Sport
+https://ucdn.beetv.kz/bpk-tv/000000135/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/trace-sport-stars.png" tvg-id="trace-sport-stars" group-title="Спорт", Trace Sport Stars
+https://ucdn.beetv.kz/bpk-tv/000001122/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002478/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/eurosport1.png" tvg-id="eurosport1" group-title="Спорт", Eurosport 1
+https://ucdn.beetv.kz/bpk-tv/000002478/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002479/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/eurosport2.png" tvg-id="eurosport2" group-title="Спорт", Eurosport 2
+https://ucdn.beetv.kz/bpk-tv/000002479/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002649/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/setanta-kz.png" tvg-id="setanta-kz" group-title="Спорт", Setanta Qazaqstan
+https://ucdn.beetv.kz/bpk-tv/000002649/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8?begin=${start}&end=${timestamp}" channelId="3705" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tochka-otryva.png" tvg-id="tochka-otryva" group-title="Спорт", Точка отрыва
+https://ucdn.beetv.kz/bpk-tv/000003208/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4848" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/setanta-sports.png" tvg-id="setanta-sports" group-title="Спорт", Setanta Sports 1
+https://ucdn.beetv.kz/bpk-tv/000004498/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4849" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/setanta-sports-plus.png" tvg-id="setanta-sports-plus" group-title="Спорт", Setanta Sports 2
+https://ucdn.beetv.kz/bpk-tv/000004499/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000007802/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ufc.png" tvg-id="ufc" group-title="Спорт", Удар
+https://ucdn.beetv.kz/bpk-tv/000007802/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/redbull-tv.png" tvg-country="AT" group-title="Спорт", Red Bull TV
+http://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-id="match-tv" tvg-logo="https://ngrch.github.io/iptv/logos/match.png", Матч ТВ (резерв)
+https://bl.video.matchtv.ru/media/playlist/free_d46d0cf1712c0542ec7fd4f0808f600a_hd/17_89756005/1080/e6bef86de8a133cd7b27deb040758a00/4796141934.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Премьер" group-title="Спорт", Матч! Премьер [РЕЗЕРВ]
+http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/match-football-3.png", Матч! Футбол 3
+http://185.57.68.33/110/index.m3u8
+#EXTINF:-1 group-title="Спорт" tvg-logo="https://ngrch.github.io/iptv/logos/match-football-3.png", Матч! Футбол 3 (резерв)
+http://176.100.46.245:90/matchfootball3/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tnt-music.png" tvg-id="tnt-music" group-title="Музыка", Fon Music
+https://ucdn.beetv.kz/bpk-tv/000000013/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mezzo.png" tvg-id="mezzo" group-title="Музыка", Mezzo
+https://ucdn.beetv.kz/bpk-tv/000000030/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="148" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/muzyka-pervogo.png" tvg-id="muzyka-pervogo" tvg-country="RU" group-title="Музыка", Музыка первого
+https://ucdn.beetv.kz/bpk-tv/000000204/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" channelId="47" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/shanson-tv.png" tvg-id="shanson-tv" tvg-country="RU" group-title="Музыка", Шансон ТВ
+https://ucdn.beetv.kz/bpk-tv/000000210/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mcm-top.png" tvg-id="mcm-top" group-title="Музыка", MCM Top
+https://ucdn.beetv.kz/bpk-tv/000000327/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1476" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/1hd.png" tvg-id="1hd" group-title="Музыка", 1HD Music Television
+https://ucdn.beetv.kz/bpk-tv/000001020/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/trace-urban.png" tvg-id="trace-urban" group-title="Музыка", Trace Urban
+https://ucdn.beetv.kz/bpk-tv/000001661/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kuraj.png" tvg-id="kuraj" tvg-country="RU" group-title="Музыка", Курай
+http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/radio-strana-fm-tv.png" tvg-id="radio-strana-fm-tv" tvg-country="RU" group-title="Музыка", Страна FM
+http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/onemuz.png" group-title="Музыка", Первый музыкальный канал
+http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/onemuz.png" group-title="Музыка", Первый музыкальный канал
+http://hz1.teleport.cc/HLS/SD.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/onemuz.png" group-title="Музыка", Первый музыкальный канал
+http://rtmp.one.by:1200
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/onemuz.png" group-title="Музыка", Первый музыкальный канал
+http://rtmp.one.by:1300
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ocko-cz.png" tvg-id="ocko-cz" tvg-country="CZ" group-title="Музыка", Ocko
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_hq.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ocko-expres-cz.png" tvg-id="ocko-expres-cz" tvg-country="CZ" group-title="Музыка", Ocko Expres
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_hq.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ocko-gold.png" tvg-country="CZ" group-title="Музыка", Ocko Gold
+https://ocko-live.ssl.cdn.cra.cz/channels/ocko_gold/playlist/cze/live_hq.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/retro-music.png" tvg-id="retro-music-cz" tvg-country="CZ" group-title="Музыка", Retro Music
+https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tvmchannel.png" tvg-id="tvmchannel" group-title="Музыка", TVM Channel
+https://cdn-01.bonus-tv.ru/tvm_edge/playlist.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", МУЗ-ТВ
+https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 group-title="Музыка" tvg-id="muztv" tvg-logo="https://ngrch.github.io/iptv/logos/muz_tv.png", МУЗ-ТВ (резерв)
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/bbc.png" group-title="Новости", BBC World News
+https://ucdn.beetv.kz/bpk-tv/000000014/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" channelId="217" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/euronews.png" group-title="Новости", Euronews
+https://ucdn.beetv.kz/bpk-tv/000000025/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="405" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rtvi.png" tvg-id="rtvi" group-title="Новости", RTVi
+https://ucdn.beetv.kz/bpk-tv/000000039/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="9" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rbk.png" tvg-id="rbk" tvg-country="RU" group-title="Новости", РБК
+https://ucdn.beetv.kz/bpk-tv/000000091/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000198/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rossia-24.png" tvg-id="rossia-24" tvg-country="RU" group-title="Новости", Россия 24
+https://ucdn.beetv.kz/bpk-tv/000000198/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/france-24.png" tvg-id="france-24" group-title="Новости", France 24
+https://ucdn.beetv.kz/bpk-tv/000000290/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/euronews-en.png" tvg-id="euronews-en" group-title="Новости", Euronews English
+https://ucdn.beetv.kz/bpk-tv/000002455/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="589" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir-24.png" tvg-id="mir-24" tvg-country="RU" group-title="Новости", Мир 24
+https://ucdn.beetv.kz/bpk-tv/000002557/tve/index.m3u8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/izvestia.png" tvg-id="izvestia" group-title="Новости", Известия
+http://hls-igi.cdnvideo.ru/igi/igi_sq/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/24news-ua.png" tvg-id="24news-ua" tvg-country="UA" group-title="Новости", Канал 24 HD
+http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/chunklist_b2600000.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/360-news.png" tvg-id="360-news" tvg-country="RU" group-title="Новости", 360° Новости
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/9kanal-israel.png" tvg-id="9kanal-israel" group-title="Новости", 9 канал (Израиль)
+https://contact.gostreaming.tv/Con-11/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/9kanal-israel.png" tvg-id="9kanal-israel" group-title="Новости", 9 канал (Израиль)
+https://contact.gostreaming.tv/Con-11/tracks-v1a1/mono.ts.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv-brics.png" tvg-id="tv-brics" group-title="Новости", TV BRICS
+https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/deutsche-welle-ru.png" tvg-id="deutsche-welle-ru" group-title="Новости", Deutsche Welle
+https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/master.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/dozhd.png" tvg-id="dozhd" group-title="Новости", Дождь
+https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kongresstv.png" tvg-id="kongresstv" group-title="Новости", Конгресс ТВ
+https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/rossia-24.png" tvg-id="rossia-24" tvg-name="Россия 24 HD (резерв Смотрим)" group-title="Новости", Россия 24 HD (резерв Смотрим)
+https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/texno-24.png" tvg-id="texno-24" group-title="Познавательные", Т24
+https://ucdn.beetv.kz/bpk-tv/000000008/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="56" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/national-geographic.png" tvg-id="national-geographic" group-title="Познавательные", National Geographic
+https://ucdn.beetv.kz/bpk-tv/000000034/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zdorovoe-tv.png" tvg-id="zdorovoe-tv" group-title="Познавательные", Здоровое ТВ
+https://ucdn.beetv.kz/bpk-tv/000000057/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mama.png" tvg-id="mama" group-title="Познавательные", Мама
+https://ucdn.beetv.kz/bpk-tv/000000070/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000202/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/english-club-tv.png" tvg-id="english-club-tv" group-title="Познавательные", English Club TV
+https://ucdn.beetv.kz/bpk-tv/000000202/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="176" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/vremya.png" tvg-id="vremia" group-title="Познавательные", Время
+https://ucdn.beetv.kz/bpk-tv/000000205/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="50" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/animal-planet-eu.png" tvg-id="animal-planet-eu" group-title="Познавательные", Animal Planet
+https://ucdn.beetv.kz/bpk-tv/000000216/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="167" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zoopark.png" tvg-id="zoopark" group-title="Познавательные", ZOOпарк
+https://ucdn.beetv.kz/bpk-tv/000000260/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/galaxy-tv.png" tvg-id="galaxy-tv" group-title="Познавательные", Тайны галактики
+https://ucdn.beetv.kz/bpk-tv/000000332/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/moya-planeta.png" tvg-id="moya-planeta" group-title="Познавательные", Планета
+https://ucdn.beetv.kz/bpk-tv/000001049/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1815" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zhivaya-priroda.png" tvg-id="zhivaya-priroda" group-title="Познавательные", Живая природа
+https://ucdn.beetv.kz/bpk-tv/000001187/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="57" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/discovery-channel.png" tvg-id="discovery-channel" group-title="Познавательные", Discovery Channel
+https://ucdn.beetv.kz/bpk-tv/000001496/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3162" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-pravo.png" tvg-id="ntv-pravo" tvg-country="RU" group-title="Познавательные", НТВ право
+https://ucdn.beetv.kz/bpk-tv/000002759/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/viasat-explore.png" tvg-id="viasat-explore" group-title="Познавательные", Viju explore
+https://ucdn.beetv.kz/bpk-tv/000004157/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="164" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nat-geo-wild.png" tvg-id="nat-geo-wild" group-title="Познавательные", Nat Geo Wild
+https://ucdn.beetv.kz/bpk-tv/000004474/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="159" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/kluch.png" tvg-id="kluch" group-title="Познавательные", Ключ
+https://ucdn.beetv.kz/bpk-tv/000009017/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/viasat-history.png" tvg-id="viasat-history" group-title="Познавательные", Viju History
+https://ucdn.beetv.kz/bpk-tv/000005528/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/viasat-nature.png" tvg-id="viasat-nature" group-title="Познавательные", Viju nature
+https://ucdn.beetv.kz/bpk-tv/000006482/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5216" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/big-planet.png" tvg-id="big-planet" group-title="Познавательные", Big Planet
+https://ucdn.beetv.kz/bpk-tv/000008052/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5190" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/terra-ru.png" tvg-id="terra-ru" group-title="Познавательные", Terra
+https://ucdn.beetv.kz/bpk-tv/000008142/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/curiosity-stream.png" tvg-id="curiosity-stream" group-title="Познавательные", Curiosity
+https://ucdn.beetv.kz/bpk-tv/000009538/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nadezhda.png" tvg-id="nadezhda" group-title="Познавательные", Надежда
+http://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tri-angela.png" tvg-id="tri-angela" group-title="Познавательные", Три Ангела
+https://hls.tv.3angels.ru/stream/HQ.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/chestny-detektiv.png" tvg-id="chestny-detektiv" tvg-country="RU" group-title="Познавательные", Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/gnc.png" group-title="Познавательные", GNC
+https://live-gnctv.cdnvideo.ru/gnctv_hls_tcode/gnctv_tc1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-pravo.png" tvg-id="ntv-pravo" tvg-name="НТВ Право (резерв НТВ)" group-title="Познавательные", НТВ Право (резерв НТВ)
+https://cdn.ntv.ru/th_pravo/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ Неизвестная Россия" group-title="Познавательные", НТВ Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Факты HD" group-title="Познавательные", Смотрим 100% Факты HD
+https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/rutube-investigation-discovery.png", Investigation Discovery
+https://bl.rutube.ru/livestream/a91d58870b9a0d23b2309d020ac4b354/index.m3u8?s=s8mTdm-bXe_EPanpgFwHIA&e=2097192831
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/discovery-channel.png" tvg-id="discovery-channel" tvg-name="Discovery Channel HD (резерв)" group-title="Познавательные", Discovery Channel HD (резерв) [РЕЗЕРВ]
+http://217.113.17.129/Discovery/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-id="zvezda-plus" tvg-logo="https://ngrch.github.io/iptv/logos/zvezda.png", Звезда Плюс
+https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/rtd.png", RTД
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/terra-incognita.png", Terra Incognita
+https://stitch.teletarget.ru/vintera/terra/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/bolshaya-aziya.png", Большая Азия
+http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/neizvestnaya-planeta.png", Неизвестная Планета
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/polet.png", Полет
+http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/akva.png", Аква
+http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/univer-univer.png", Univer Универ
+http://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/prosveshchenie.png", Просвещение
+https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
+#EXTINF:-1 group-title="Познавательные" tvg-logo="https://ngrch.github.io/iptv/logos/nano-nano.png", Nano Нано
+http://185.23.80.23:8080/NANO_HD/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/fashion-one.png" tvg-id="fashion-one" group-title="Хобби и увлечения", Fashion & Lifestyle
+https://ucdn.beetv.kz/bpk-tv/000000439/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3161" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-style.png" tvg-id="ntv-style" tvg-country="RU" group-title="Хобби и увлечения", НТВ стиль
+https://ucdn.beetv.kz/bpk-tv/000002761/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/womens-magazine.png" tvg-id="womens-magazine" group-title="Хобби и увлечения", Women's Magazine
+https://ucdn.beetv.kz/bpk-tv/000008065/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/lapki-live.png" tvg-id="lapki-live" group-title="Хобби и увлечения", Лапки Live
+https://ucdn.beetv.kz/bpk-tv/000008551/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nowy-igrowoj.png" tvg-id="nowy-igrowoj" group-title="Хобби и увлечения", Новый игровой канал
+https://ucdn.beetv.kz/bpk-tv/000008615/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/luxury-hd.png" tvg-id="luxury-hd" tvg-country="RU" group-title="Хобби и увлечения", Luxury HD
+https://s1.tv-nano.com/Luxury_rec/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/ntv-style.png" tvg-id="ntv-style" tvg-name="НТВ Стиль жизни (резерв НТВ)" group-title="Хобби и увлечения", НТВ Стиль жизни (резерв НТВ)
+https://cdn.ntv.ru/th_style/playlist.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/domashnie-zhivotnye.png" tvg-id="domashnie-zhivotnye" group-title="Хобби и увлечения", Домашние животные
+https://ucdn.beetv.kz/bpk-tv/000000146/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="161" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/telekafe.png" tvg-id="telekafe" group-title="Хобби и увлечения", Телекафе
+https://ucdn.beetv.kz/bpk-tv/000000206/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/muzhskoy.png" tvg-id="muzhskoy" group-title="Хобби и увлечения", Мужской
+https://ucdn.beetv.kz/bpk-tv/000000286/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="325" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zagorodnaya-zhizn.png" tvg-id="zagorodnaya-zhizn" group-title="Хобби и увлечения", Загородная жизнь
+https://ucdn.beetv.kz/bpk-tv/000000289/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="223" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/oruzhie.png" tvg-id="oruzhie" group-title="Хобби и увлечения", Оружие
+https://ucdn.beetv.kz/bpk-tv/000000308/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/eda-hd-int.png" tvg-id="eda-hd-int" group-title="Хобби и увлечения", Еда премиум международный
+https://ucdn.beetv.kz/bpk-tv/000000588/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="1282" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/avto24.png" tvg-id="avto24" group-title="Хобби и увлечения", Авто 24
+https://ucdn.beetv.kz/bpk-tv/000000815/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/mir-uvlecheniy.png" tvg-id="mir-uvlecheniy" group-title="Хобби и увлечения", #Ктокуда
+https://ucdn.beetv.kz/bpk-tv/000001377/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4646" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/glazami-turista.png" tvg-id="glazami-turista" group-title="Хобби и увлечения", Глазами туриста
+https://ucdn.beetv.kz/bpk-tv/000001414/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="646" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/bobior.png" tvg-id="bobior" tvg-country="RU" group-title="Хобби и увлечения", Бобёр
+https://ucdn.beetv.kz/bpk-tv/000001478/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002510/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/oxota-i-rybalka.png" tvg-id="oxota-i-rybalka" group-title="Хобби и увлечения", Охота и рыбалка
+https://ucdn.beetv.kz/bpk-tv/000002510/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3295" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/poexali.png" tvg-id="poexali" tvg-country="RU" group-title="Хобби и увлечения", Поехали!
+https://ucdn.beetv.kz/bpk-tv/000002991/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3709" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/dialogi-o-rybalke.png" tvg-id="dialogi-o-rybalke" group-title="Хобби и увлечения", Диалоги о рыбалке
+https://ucdn.beetv.kz/bpk-tv/000003174/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="4025" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/nasha-tema.png" tvg-id="nasha-tema" group-title="Хобби и увлечения", Наша тема
+https://ucdn.beetv.kz/bpk-tv/000003785/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/appetitny.png" tvg-id="appetitny" group-title="Хобби и увлечения", Аппетитный
+https://ucdn.beetv.kz/bpk-tv/000008877/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/teledom.png" tvg-id="teledom" group-title="Хобби и увлечения", Теледом
+https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 group-title="Хобби и увлечения" tvg-logo="https://ngrch.github.io/iptv/logos/555-hunt-fishing-tv.png", 555 Hunt Fishing TV
+http://193.169.178.29:8081/podsekaiTV/chanelHD/playlist.m3u8
+#EXTINF:-1 group-title="Хобби и увлечения" tvg-logo="https://ngrch.github.io/iptv/logos/kulinar.png", Kulinar
+https://api.alpaca.t62a.com/hls/9110/index.m3u8
+#EXTINF:-1 group-title="Хобби и увлечения" tvg-logo="https://ngrch.github.io/iptv/logos/joy-cook.png", Joy Cook
+https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000000195/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/voprosy-i-otvety.png" tvg-id="voprosy-i-otvety" group-title="Развлекательные", Вопросы и ответы
+https://ucdn.beetv.kz/bpk-tv/000000195/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="22" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/perec-int.png" tvg-id="perec-int" group-title="Развлекательные", Перец
+https://ucdn.beetv.kz/bpk-tv/000001248/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="67" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tlc.png" tvg-id="tlc" group-title="Развлекательные", TLC
+https://ucdn.beetv.kz/bpk-tv/000001498/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="36" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/8kanal-eu.png" tvg-id="8kanal-eu" group-title="Развлекательные", 8 канал
+https://ucdn.beetv.kz/bpk-tv/000001564/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="-1" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/centralnoye-tv.png" tvg-id="centralnoye-tv" group-title="Развлекательные", Центральное ТВ
+https://ucdn.beetv.kz/bpk-tv/000001880/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="3871" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/anekdottv.png" tvg-id="anekdottv" group-title="Развлекательные", Анекдот ТВ
+https://ucdn.beetv.kz/bpk-tv/000001921/tve/index.m3u8
+#EXTINF:0 type="stream" catchup="shift" catchup-days="6" catchup-source="https://ucdn.beetv.kz/bpk-tv/000002926/tve/index.m3u8?begin=${start}&end=${timestamp}" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tnt4-international.png" tvg-id="tnt4-international" group-title="Развлекательные", ТНТ4
+https://ucdn.beetv.kz/bpk-tv/000002926/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/zal-suda.png" tvg-id="zal-suda" tvg-country="RU" group-title="Развлекательные", Зал суда
+https://ucdn.beetv.kz/bpk-tv/000006638/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/gags-network.png" tvg-id="gags-network" tvg-country="RU" group-title="Развлекательные", Gags Network
+https://ucdn.beetv.kz/bpk-tv/000006639/tve/index.m3u8
+#EXTINF:0 type="stream" channelId="5218" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/main/logo/plan-b.png" tvg-id="plan-b" group-title="Развлекательные", plan B
+https://ucdn.beetv.kz/bpk-tv/000007625/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/narod-vsio-vidit.png" tvg-id="narod-vsio-vidit" group-title="Развлекательные", Народ Всё Видит
+https://ucdn.beetv.kz/bpk-tv/000008614/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-oir.png" tvg-id="beetv-oir" group-title="Развлекательные", BeeTV Орел и Решка
+https://ucdn.beetv.kz/bpk-tv/000009427/tve/index.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/beetv-vd.png" tvg-id="beetv-vd" group-title="Развлекательные", BeeTV Вещдок
+https://ucdn.beetv.kz/bpk-tv/000009428/tve/index.m3u8
+#EXTINF:0 type="stream" group-title="Развлекательные", BeeTV Shows
+https://ucdn.beetv.kz/bpk-tv/000009433/tve/index.m3u8
+#EXTINF:0 tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/tv-pro.png" group-title="Развлекательные", TV PRO
+http://rtmp.tvpro-online.ru/hls/ch1.m3u8
+#EXTINF:0 type="stream" tvg-logo="https://raw.githubusercontent.com/Monoloshka/iptv/refs/heads/main/logo/7-tv.png" tvg-id="7tv" tvg-country="RU" group-title="Развлекательные", 7 TV
+https://v4.proofix.ru/7tv-live/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-logo="https://ar2020.gazprom-media.com/images/content/NTV_white.png" tvg-name="НТВ Своя игра HD" group-title="Развлекательные", НТВ Своя игра HD
+https://cdn-dvr.ntv.ru/svoya_igra/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Праздник HD" group-title="Развлекательные", Смотрим 100% Праздник HD
+https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% к 1 HD" group-title="Развлекательные", Смотрим 100% к 1 HD
+https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим 100% Ток-шоу HD" group-title="Развлекательные", Смотрим 100% Ток-шоу HD
+https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Твоё ТВ HD" group-title="Развлекательные", Твоё ТВ HD
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Твоё ТВ Юмор HD" group-title="Развлекательные", Твоё ТВ Юмор HD
+http://tvoetv.space:8080/tvoetv_humor/index.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="sts-love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png", СТС Love (резерв)
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю
+https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="yu" tvg-logo="https://ngrch.github.io/iptv/logos/you.png", Ю (резерв)
+https://cdn-01.bonus-tv.ru/u/index.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="che" tvg-logo="https://ngrch.github.io/iptv/logos/che.png", Че
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="НТВ Витрина HD" group-title="Развлекательные", НТВ Витрина HD [РЕЗЕРВ]
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-logo="https://ngrch.github.io/iptv/logos/smotrim.png", Смотрим
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="Развлекательные" tvg-id="2na2" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png", 2x2
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="RU.TV HD" group-title="Тестовые", RU.TV HD [ТЕСТ]
+https://bl.rutube.ru/livestream/b1eb8e90d7e636677b3eb73b4fcbb717/index.m3u8?e=2069285076&s=d-E-bxKy2v3EEJ94RQX9CA&scheme=https
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="RU.TV (резерв)" group-title="Тестовые", RU.TV (резерв) [ТЕСТ]
+http://185.121.1.163:8083/RuTV/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим — Мелодрамы" group-title="Тестовые", Смотрим — Мелодрамы [ТЕСТ]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8
+#EXTINF:-1 group-title="Тестовые" tvg-logo="https://ngrch.github.io/iptv/logos/kinosemya.png", Киносемья [ТЕСТ]
+http://185.121.1.163:8083/Kinosemya/index.m3u8
+#EXTINF:-1 group-title="Тестовые", Кино ТВ [ТЕСТ]
+http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="Тестовые", Все ТВ [ТЕСТ]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_VSETVHD/variant.m3u8
+#EXTINF:-1 group-title="Тестовые" tvg-logo="https://ngrch.github.io/iptv/logos/plyus-minus-16.png", Плюс минус 16 [ТЕСТ]
+https://media.16pm.ru/live/index.m3u8
+#EXTINF:-1 group-title="Тестовые" tvg-id="karusel" tvg-logo="https://ngrch.github.io/iptv/logos/karusel.png", Карусель (Россия) [ТЕСТ]
+https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Страна" group-title="Тестовые", Матч! Страна [ТЕСТ]
+http://185.46.48.18:80/match/tracks-v1a1/mono.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Планета" group-title="Тестовые", Матч! Планета [ТЕСТ]
+https://sc.id-tv.kz:443/MatchPlaneta_36_37.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Арена" group-title="Тестовые", Матч! Арена [ТЕСТ]
+http://185.32.44.154/matcharena/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Игра" group-title="Тестовые", Матч! Игра [ТЕСТ]
+http://flussonic.azfiber.net:80/RU-matchiqra/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Боец" group-title="Тестовые", Матч! Боец [ТЕСТ]
+http://flussonic.azfiber.net:80/RU-matchoech/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Футбол 1 HD" group-title="Тестовые", Матч! Футбол 1 HD [ТЕСТ]
+http://bl.uma.media/live/126863/HLS/6866944_4/2/1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Футбол 2 HD" group-title="Тестовые", Матч! Футбол 2 HD [ТЕСТ]
+http://bl.uma.media/live/126864/HLS/6866944_4/2/1/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Ultra (название потока не подтверждено)" group-title="Тестовые", Матч! Ultra (название потока не подтверждено) [РЕЗЕРВ]
+http://tv.tuva.ru/machtv/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Футбол 1 HD (резерв)" group-title="Тестовые", Матч! Футбол 1 HD (резерв) [ТЕСТ]
+http://31.148.5.241/Match_Football_1_HD/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Матч! Футбол 2 HD (резерв)" group-title="Тестовые", Матч! Футбол 2 HD (резерв) [ТЕСТ]
+http://31.148.5.241/Match_Football_2_HD/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Смотрим — Тайны" group-title="Тестовые", Смотрим — Тайны [ТЕСТ]
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/playlist.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Discovery Science HD" group-title="Тестовые", Discovery Science HD [ТЕСТ]
+http://live02-cdn.tv.ti.ru:80/dtv/id248_NBN_SG--DiscoveryScienceHD/04/plst.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Discovery Showcase HD" group-title="Тестовые", Discovery Showcase HD [ТЕСТ]
+http://185.22.183.157:8085/media/hls_183_157/discov_showcasehd/index.m3u8
+#EXTINF:0 type="stream" tvg-country="RU" tvg-name="Discovery World" group-title="Тестовые", Discovery World [ТЕСТ]
+http://hlsstr02.svc.iptv.rt.ru/hls/CH_DISCOVERYWORLD/variant.m3u8
+#EXTINF:-0 group-title="Тестовые" tvg-logo="https://ngrch.github.io/iptv/logos/sledstvie-veli.png", Следствие вели... [ТЕСТ]
+https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8
+#EXTINF:-1 group-title="Тестовые" tvg-logo="https://ngrch.github.io/iptv/logos/otkrytyy-mir.png", Открытый мир [ТЕСТ]
+https://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 group-title="Тестовые" tvg-logo="https://ngrch.github.io/iptv/logos/tonus.png", Тонус [ТЕСТ]
+http://194.143.148.28/Mir24/index.m3u8
